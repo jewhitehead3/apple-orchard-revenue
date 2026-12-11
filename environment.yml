@@ -1,8 +1,11 @@
-name: base
+name: apple-orchard-revenue
 channels:
   - conda-forge
 dependencies:
-- numpy
-- seaborn
-- ipywidgets
-- scipy
+  - python>=3.11
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - ipywidgets
+  - jupyterlab
